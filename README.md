@@ -52,7 +52,7 @@ In addition to the four core panels, the dashboard includes dedicated sections f
 ## Features
 
 - **Interactive Visualizations** — Dynamic SVG charts with tooltips, series toggles, and dropdown filters.
-- **Mobile-Ready Navigation** — Smooth collapsible navigation drawer (لیست کشویی) with backdrop blur, keyboard (Esc) support, and responsive KPI/card layouts for small screens.
+- **Mobile-Ready Navigation** — Smooth collapsible navigation with backdrop blur, keyboard (Esc) support, and responsive KPI/card layouts for small screens.
 - **One-Click CSV Export** — Export the active panel's underlying dataset directly from the browser (UTF-8 with BOM for seamless Excel/Persian compatibility).
 - **Zero External Dependencies** — Bundled Vazirmatn font and embedded JSON dataset inside a single standalone index.html.
 - **Transparent Methodology** — Explicit discrepancy notes, sensitivity checks, and direct links to official municipal yearbook archives.
